@@ -1,0 +1,19 @@
+{
+  "name": "ra2311003020451-notification-system",
+  "version": "1.0.0",
+  "description": "Priority Inbox Algorithm — Stage 1",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node index.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
